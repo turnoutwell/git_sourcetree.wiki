@@ -35,3 +35,5 @@ GitHub를 이용한 협업 연습 저장소의 위키!
 [미생성된문서](https://github.com/turnoutwell/git_sourcetree/wiki/미생성된문서)
 
 [[미 생성된 문서 연습 대괄호]]
+
+[[여기] https://github.com/turnoutwell/study/wiki/미생성된 문서]]를 클릭하세요
