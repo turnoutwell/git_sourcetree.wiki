@@ -32,4 +32,4 @@ GitHub를 이용한 협업 연습 저장소의 위키!
 
 [테스트링크] (https://github.com/turnoutwell/study)
 
-[미생성된문서] (https://github.com/turnoutwell/study/wiki/미생성된문서)
+[미생성된문서] (https://github.com/turnoutwell/git_sourcetree/wiki/미생성된문서)
