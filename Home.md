@@ -28,7 +28,7 @@ GitHub를 이용한 협업 연습 저장소의 위키!
 
 #문서링크
 
-[Test1](https://github.com/turnoutwell/study/wiki/Test1)
+[Test1](https://github.com/turnoutwell/git_sourcetree/wiki/Test1)
 
 [테스트 링크](https://github.com/turnoutwell/study)
 
